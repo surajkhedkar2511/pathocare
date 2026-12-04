@@ -1,4 +1,3 @@
-# pathocare
 # 🔬 Morya Pathology Lab Software (मोरया पॅथॉलॉजी लॅब)
 
 Complete, production-ready Pathology Laboratory Information System designed for **Morya Pathology Lab (मोरया पॅथॉलॉजी लॅब)** with exact reference pathology report layout, 1-page A4 print layout, instant WhatsApp report dispatch, PDF downloads, and complete SQL database schema.
